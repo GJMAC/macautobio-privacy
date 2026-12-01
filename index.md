@@ -1,4 +1,5 @@
-# Privacy Policy
+# MacAutoBio
+## Privacy Policy
 
 **Effective Date: September 9, 2026**
 
