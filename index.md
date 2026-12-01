@@ -1,6 +1,6 @@
 # MacAutoBio
 ## Privacy Policy
-
+ 
 **Effective Date: September 9, 2026**
 
 MacAutoBio (hereinafter referred to as “the App”) is designed to keep your vehicle and maintenance information under your control. This Privacy Policy explains what information the App collects and how that information is handled.
